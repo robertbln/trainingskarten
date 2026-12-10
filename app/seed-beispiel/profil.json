@@ -1,0 +1,31 @@
+{
+  "name": "Trainingskarten",
+  "symbol": "🏋️",
+  "abschnitte": [
+    { "key": "mobilisieren", "label": "Mobilisieren" },
+    { "key": "aufwaermen", "label": "Aufwärmen" },
+    { "key": "hauptteil", "label": "Hauptteil" },
+    { "key": "technik", "label": "Technik" },
+    { "key": "cooldown", "label": "Cooldown" }
+  ],
+  "schwerpunkte": [
+    { "key": "ausdauer", "label": "Ausdauer" },
+    { "key": "kraft", "label": "Kraft" },
+    { "key": "schnelligkeit", "label": "Schnelligkeit" },
+    { "key": "koordination", "label": "Koordination" },
+    { "key": "beweglichkeit", "label": "Beweglichkeit" }
+  ],
+  "material": [
+    { "key": "matte", "label": "Matte" },
+    { "key": "huetchen", "label": "Hütchen" },
+    { "key": "ball", "label": "Ball" },
+    { "key": "springseil", "label": "Springseil" },
+    { "key": "stoppuhr", "label": "Stoppuhr" }
+  ],
+  "abkuerzungen": [
+    { "kurz": "A / B", "lang": "Partnerrollen" },
+    { "kurz": "Wdh.", "lang": "Wiederholungen" },
+    { "kurz": "je Seite", "lang": "erst links, dann rechts" }
+  ],
+  "vorlagen": { "einzahl": "Beispieltraining", "mehrzahl": "Beispieltrainings" }
+}

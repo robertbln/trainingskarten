@@ -1,0 +1,93 @@
+name: CI
+
+# push/PR: jede Änderung prüfen.
+# schedule: wöchentlich auch ohne Änderung — neue Sicherheitsmeldungen zu npm-
+# Paketen und ein neues node:24-alpine fallen so auf, bevor der Checkmk-Check
+# auf dem Server anschlägt.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    name: npm audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Abhängigkeiten auflösen
+        working-directory: app
+        run: npm install --omit=dev --no-fund --ignore-scripts
+      - name: Bekannte Lücken
+        working-directory: app
+        run: npm audit --omit=dev --audit-level=moderate
+
+  test:
+    name: Build + Tests
+    runs-on: ubuntu-latest
+    env:
+      APP_PASSWORD: ci-testpasswort-123
+      TEST_URL: http://127.0.0.1:8199
+      PLAYWRIGHT_VERSION: "1.49.0"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Image bauen
+        run: docker build --pull -t app:ci .
+
+      # Leere Datenbank: die App legt sie beim Start aus app/seed/ an.
+      # Fotos gibt es in der CI keine — die Tests kommen ohne aus.
+      - name: Instanz starten
+        run: |
+          mkdir -p "$RUNNER_TEMP/data" "$RUNNER_TEMP/images" "$RUNNER_TEMP/shots"
+          chmod 777 "$RUNNER_TEMP/data" "$RUNNER_TEMP/shots"
+          docker run -d --name app -p 127.0.0.1:8199:8080 \
+            -e APP_PASSWORD -e COOKIE_INSECURE=1 \
+            -v "$RUNNER_TEMP/data:/data" -v "$RUNNER_TEMP/images:/images:ro" \
+            app:ci
+          for i in $(seq 1 30); do
+            curl -fsS "$TEST_URL/healthz" >/dev/null && exit 0
+            sleep 1
+          done
+          docker logs app
+          exit 1
+
+      - name: Versionen im Image
+        run: docker exec app sh -c 'node -v; cat /etc/alpine-release; npm ls --prefix /app --depth=0'
+
+      - name: Sicherheitstest
+        run: python3 -I tests/sicherheitstest.py
+
+      - name: Funktionstest
+        run: |
+          docker run --rm --network host \
+            -e APP_PASSWORD -e TEST_URL \
+            -v "$PWD/tests/funktionstest.py:/t.py:ro" -v "$RUNNER_TEMP/shots:/out" \
+            "mcr.microsoft.com/playwright/python:v${PLAYWRIGHT_VERSION}-noble" \
+            sh -c "pip install -q playwright==${PLAYWRIGHT_VERSION} && python3 /t.py"
+
+      - name: Container-Log
+        if: always()
+        run: docker logs app 2>&1 | tail -50
+
+      - name: Screenshots sichern
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: ${{ runner.temp }}/shots
+          if-no-files-found: ignore
+          retention-days: 14

@@ -1,0 +1,20 @@
+{
+  "name": "trainingskarten",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Trainingskarten zu Trainings zusammenstellen, würfeln und durchführen",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "overrides": {
+    "qs": "^6.16.0"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}

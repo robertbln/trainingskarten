@@ -1,0 +1,35 @@
+services:
+  trainingskarten:
+    build: .
+    image: trainingskarten:latest
+    # Name, Port und Pfade kommen aus .env (Docker Compose liest sie dort
+    # automatisch); ohne Eintrag gelten die Werte hinter ":-".
+    container_name: ${CONTAINER_NAME:-trainingskarten}
+    restart: always
+    env_file: .env
+    # Härtung: keine Rechteausweitung, keine Capabilities. Die Anwendung
+    # lauscht auf 8080 (>1024) und braucht daher auch NET_BIND_SERVICE nicht.
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    # Grenzen: gemessener Verbrauch ~35 MiB / 11 Prozesse. Der Deckel fängt
+    # einen Ausreißer ab, ohne den Normalbetrieb zu bremsen.
+    mem_limit: 512m
+    cpus: 1.0
+    pids_limit: 100
+    ports:
+      # Nur lokal erreichbar — nach außen über einen Reverse Proxy
+      - 127.0.0.1:${HOST_PORT:-8123}:8080
+    volumes:
+      # Datenbank und Anmeldeprotokoll
+      - ${DATA_DIR:-./data}:/data
+      # Fotos der Originalkarten, nur lesend (optional)
+      - ${IMAGES_DIR:-./images}:/images:ro
+      # Optional ein eigenes Sportprofil einhängen, siehe README:
+      # - ./mein-profil:/profil:ro    (dazu PROFIL_DIR=/profil in .env)
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

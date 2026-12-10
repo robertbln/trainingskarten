@@ -1,0 +1,27 @@
+# Geheimnisse — Startpasswort
+.env
+.env.*
+
+# Karteninhalte — bleiben auf dem Server. Ohne seed/ startet die App mit
+# den Beispielkarten aus app/seed-beispiel/.
+app/seed/
+import/
+
+# Betriebsdoku dieses Servers (Domain, Pfade, offene Sicherheitspunkte)
+info.txt
+HANDOVER.md
+DOKUMENTATION-TECHNIK.md
+DOKUMENTATION-INHALT.md
+
+# Lokale Claude-Code-Einstellungen
+.claude/settings.local.json
+
+# Entsteht beim Bauen bzw. lokalen Ausführen
+/data/
+/images/
+node_modules/
+app/node_modules/
+__pycache__/
+*.db
+*.db-shm
+*.db-wal

@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Beispiel 1 — Grundaufbau",
+    "slots": ["bsp-mob-einlaufen", "bsp-auf-aktivierung", "bsp-par-intervalle", "bsp-tec-ganz-teil-ganz", "bsp-cd-dehnen"]
+  },
+  {
+    "name": "Beispiel 2 — Schnelligkeit und Reaktion",
+    "slots": ["bsp-mob-dynamisch", "bsp-auf-lauf-abc", "bsp-par-reaktion", "bsp-tec-variabel", "bsp-cd-auslaufen"]
+  }
+]

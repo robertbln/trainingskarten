@@ -1,0 +1,14 @@
+{
+  "name": "Trainingskarten",
+  "short_name": "Training",
+  "description": "Trainingskarten zu Einheiten zusammenstellen",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12141a",
+  "theme_color": "#12141a",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

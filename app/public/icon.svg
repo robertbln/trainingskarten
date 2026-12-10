@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Trainingskarten">
+  <rect width="512" height="512" rx="112" fill="#12141a"/>
+  <g>
+    <rect x="112" y="112" width="288" height="40" rx="20" fill="#6aa9ff"/>
+    <rect x="112" y="176" width="288" height="40" rx="20" fill="#ff9f43"/>
+    <rect x="112" y="240" width="288" height="40" rx="20" fill="#e5322d"/>
+    <rect x="112" y="304" width="288" height="40" rx="20" fill="#a978ff"/>
+    <rect x="112" y="368" width="288" height="40" rx="20" fill="#3ecf8e"/>
+  </g>
+</svg>

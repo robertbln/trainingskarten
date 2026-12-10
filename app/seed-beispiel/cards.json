@@ -1,0 +1,186 @@
+[
+  {
+    "slug": "bsp-mob-einlaufen",
+    "category": "mobilisieren",
+    "title": "Einlaufen mit Richtungswechseln",
+    "origin": "RAMP: Raise",
+    "focus": [],
+    "equipment": [],
+    "duration": 6,
+    "items": [
+      "locker traben, Tempo langsam steigern",
+      "auf Zuruf: seitwärts, rückwärts, Richtungswechsel",
+      "Ziel: Puls und Körpertemperatur anheben"
+    ],
+    "notes": "RAMP-Phase „Raise“: mit niedriger Intensität beginnen. Quelle: https://us.humankinetics.com/blogs/strength-conditioning-fitness/the-ramp-system"
+  },
+  {
+    "slug": "bsp-mob-dynamisch",
+    "category": "mobilisieren",
+    "title": "Dynamische Mobilisation",
+    "origin": "RAMP: Mobilise",
+    "focus": [
+      "beweglichkeit"
+    ],
+    "equipment": [],
+    "duration": 8,
+    "items": [
+      "World's Greatest Stretch, je Seite 5×",
+      "Beinpendel vor/zurück und seitlich, je 10×",
+      "Hüft- und Armkreisen, je Richtung 10×",
+      "Inchworm 5×"
+    ],
+    "notes": "Vor der Belastung dynamisch statt lang gehaltener Dehnungen. Quelle: https://www.scienceforsport.com/warm-ups/ · https://pmc.ncbi.nlm.nih.gov/articles/PMC8340604"
+  },
+  {
+    "slug": "bsp-auf-aktivierung",
+    "category": "aufwaermen",
+    "title": "Aktivierung Rumpf und Hüfte",
+    "origin": "RAMP: Activate",
+    "focus": [
+      "kraft"
+    ],
+    "equipment": [
+      "matte"
+    ],
+    "duration": 8,
+    "items": [
+      "Glute Bridge 2×12",
+      "Unterarmstütz 2×30 s",
+      "Seitstütz je Seite 20 s",
+      "Ausfallschritt mit Rumpfdrehung, je Seite 6×"
+    ],
+    "notes": "RAMP-Phase „Activate“. Quelle: https://us.humankinetics.com/blogs/strength-conditioning-fitness/the-ramp-system"
+  },
+  {
+    "slug": "bsp-auf-lauf-abc",
+    "category": "aufwaermen",
+    "title": "Lauf-ABC und Steigerungsläufe",
+    "origin": "RAMP: Potentiate",
+    "focus": [
+      "schnelligkeit",
+      "koordination"
+    ],
+    "equipment": [
+      "huetchen"
+    ],
+    "duration": 8,
+    "items": [
+      "Skippings, Anfersen, Hopserlauf, je 15 m",
+      "3 Steigerungsläufe über 30 m bis knapp unter Höchsttempo",
+      "zurück jeweils locker gehen"
+    ],
+    "notes": "RAMP-Phase „Potentiate“: auf die intensiven Teile vorbereiten. Quelle: https://us.humankinetics.com/blogs/strength-conditioning-fitness/the-ramp-system · https://www.scienceforsport.com/warm-ups/"
+  },
+  {
+    "slug": "bsp-par-reaktion",
+    "category": "hauptteil",
+    "title": "Partnerübung: Reaktionsstarts",
+    "origin": "Allgemeine Trainingspraxis",
+    "focus": [
+      "schnelligkeit"
+    ],
+    "equipment": [
+      "huetchen"
+    ],
+    "duration": 10,
+    "items": [
+      "A gibt ein Signal (Klatschen oder Zeigen), B startet in die Richtung",
+      "5 m antreten, locker zurück",
+      "6 Starts, dann Rollen tauschen"
+    ],
+    "notes": "Allgemeine Trainingspraxis, keine Einzelquelle."
+  },
+  {
+    "slug": "bsp-par-intervalle",
+    "category": "hauptteil",
+    "title": "Intervalle im Wechsel",
+    "origin": "Allgemeine Trainingspraxis",
+    "focus": [
+      "ausdauer",
+      "kraft"
+    ],
+    "equipment": [
+      "stoppuhr"
+    ],
+    "duration": 12,
+    "items": [
+      "30 s Belastung, 30 s Pause",
+      "Kniebeugen, Liegestütze, Burpees nacheinander",
+      "Partner zählt und achtet auf saubere Ausführung, dann Wechsel",
+      "3 Runden"
+    ],
+    "notes": "Allgemeine Trainingspraxis, keine Einzelquelle."
+  },
+  {
+    "slug": "bsp-tec-ganz-teil-ganz",
+    "category": "technik",
+    "title": "Technik nach Ganz-Teil-Ganz",
+    "origin": "Ganz-Teil-Ganz-Methode",
+    "focus": [
+      "koordination"
+    ],
+    "equipment": [],
+    "duration": 20,
+    "items": [
+      "Bewegung einmal vollständig vormachen",
+      "in Teilschritte zerlegen und einzeln üben",
+      "wieder als Ganzes ausführen, Tempo steigern",
+      "pro Durchgang nur ein Korrekturhinweis"
+    ],
+    "notes": "Bewegung erst ganz, dann in Teilen, dann wieder ganz üben. Quelle: https://us.humankinetics.com/blogs/excerpt/when-to-teach-whole-versus-part-practice"
+  },
+  {
+    "slug": "bsp-tec-variabel",
+    "category": "technik",
+    "title": "Technik unter wechselnden Bedingungen",
+    "origin": "Variables Üben",
+    "focus": [
+      "koordination"
+    ],
+    "equipment": [],
+    "duration": 15,
+    "items": [
+      "dieselbe Technik aus verschiedenen Ausgangspositionen",
+      "Partner verändert Abstand und Timing",
+      "zum Schluss auf Signal, mit Entscheidung zwischen zwei Lösungen"
+    ],
+    "notes": "Wechselnde Bedingungen fördern die Übertragung auf neue Situationen (Metaanalyse 2024). Quelle: https://pmc.ncbi.nlm.nih.gov/articles/PMC11349744"
+  },
+  {
+    "slug": "bsp-cd-auslaufen",
+    "category": "cooldown",
+    "title": "Auslaufen und Durchatmen",
+    "origin": "Allgemeine Trainingspraxis",
+    "focus": [
+      "ausdauer"
+    ],
+    "equipment": [],
+    "duration": 5,
+    "items": [
+      "3 min locker gehen oder traben",
+      "ruhig und tief atmen, Puls kommt runter",
+      "kurze Rückmeldung: Was lief gut, was üben wir nächstes Mal?"
+    ],
+    "notes": "Allgemeine Trainingspraxis, keine Einzelquelle."
+  },
+  {
+    "slug": "bsp-cd-dehnen",
+    "category": "cooldown",
+    "title": "Statisches Dehnen",
+    "origin": "Dehnen nach der Belastung",
+    "focus": [
+      "beweglichkeit"
+    ],
+    "equipment": [
+      "matte"
+    ],
+    "duration": 8,
+    "items": [
+      "Oberschenkel vorn und hinten, Hüftbeuger, Waden, Brust",
+      "je 30 s halten, nicht wippen",
+      "nur bis zu einem deutlichen, nicht schmerzhaften Zug"
+    ],
+    "notes": "Statisch erst nach der Belastung. Verbessert die Beweglichkeit; als Verletzungsschutz ist es kaum belegt. Quelle: https://pmc.ncbi.nlm.nih.gov/articles/PMC8340604 · https://health.clevelandclinic.org/stretch-before-or-after-workout"
+  }
+]
