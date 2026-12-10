@@ -7,6 +7,13 @@ Material es gibt, legt ein **Sportprofil** fest, nicht der Code. Karten lassen
 sich in der App anlegen, bearbeiten und archivieren; ein Logbuch zeigt die
 Änderungen.
 
+<p align="center">
+  <img src="docs/screenshots/1-zusammenstellen.png" width="250" alt="Training zusammenstellen: gewürfelte Karten je Abschnitt">
+  <img src="docs/screenshots/2-karten.png" width="250" alt="Kartenübersicht nach Abschnitten">
+  <img src="docs/screenshots/3-trainingsmodus.png" width="250" alt="Trainingsmodus mit Timer und abhakbaren Übungen">
+</p>
+<p align="center"><sub>Zusammenstellen · Karten · Trainingsmodus — mit dem Beispielprofil</sub></p>
+
 - Node.js 24, Express 4, SQLite über das eingebaute `node:sqlite`
 - keine Build-Schritte, keine Frontend-Abhängigkeiten
 - Zugang über ein einzelnes Passwort
